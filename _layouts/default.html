@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{% if page.title %}{{ page.title }} — {% endif %}Siying.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Gaegu&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css"></head>
+<body><div class="wrap"><header><a class="logo" href="/">Siying.</a><nav>
+<a href="/about.html"{% if page.url == "/about.html" %} aria-current="page"{% endif %}>about</a>
+<a href="/food.html"{% if page.url == "/food.html" %} aria-current="page"{% endif %}>food</a>
+<a href="/thoughts.html"{% if page.url == "/thoughts.html" %} aria-current="page"{% endif %}>thoughts</a>
+<a href="/misc.html"{% if page.url == "/misc.html" %} aria-current="page"{% endif %}>misc.</a>
+</nav></header><main>{{ content }}</main><footer>© 2026 Siying</footer></div></body></html>
